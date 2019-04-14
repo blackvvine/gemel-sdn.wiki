@@ -106,6 +106,8 @@ apt-get install  postgresql-9.5 postgresql-client-9.5 postgresql-client-common p
 Install gtest-work:
 
 ```
+apt-get install cmake libgtest-dev
+cp -R /usr/src/gtest gtest-work
 cd gtest-work
 cmake CMakeLists.txt
 make
