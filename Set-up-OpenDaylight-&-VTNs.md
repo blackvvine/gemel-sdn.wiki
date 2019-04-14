@@ -46,7 +46,7 @@ feature:install odl-dluxapps-applications odl-restconf odl-l2switch-switch odl-m
 If you want automatic L2 switching you gotta install the following:
 
 ```
-feature-install odl-l2switch-all
+feature:install odl-l2switch-all
 ```
 
 To see the list of available features you can always run:
