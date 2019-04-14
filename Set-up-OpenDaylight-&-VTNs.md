@@ -78,6 +78,7 @@ And enable it this way:
 ```
 systemctl daemon-reload
 systemctl enable opendaylight
+systemctl start opendaylight
 ```
 
 Or, you can always just use screen instead:
