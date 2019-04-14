@@ -136,6 +136,7 @@ cd ~/odl
 
 # Clone & check-out
 git clone https://github.com/opendaylight/vtn.git
+cd vtn
 git checkout release/oxygen
 
 # Build the Java part
